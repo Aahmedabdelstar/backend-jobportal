@@ -11,7 +11,7 @@ import java.time.Instant;
 @Entity
 @Table(name = "COMPANIES")
 @Setter @Getter
-public class Company {
+public class Company extends  BaseEntity{
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
